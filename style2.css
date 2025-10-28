@@ -1,0 +1,46 @@
+/* Shared CSS for ALL pages/
+
+/*Set default font and background */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f9;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style for navigation menu /
+nav{
+   background-color: #333;
+   padding: 10px;
+}
+
+/*Style for navigation links */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* Hover effect for links */
+nav a:hover {
+color: #02e6ed;
+}
+
+/* Page headers */
+h1 {
+    color: #201c52;
+}
+
+/* Container for content: "/
+.container {
+    margin-top: 40px;
+}
+
+/*Optional: style for buttion and inputs for consistency across pages */
+button, input, label{
+    font-size: 1rem;
+    padding: 8px 12px;
+    margin: 6px;
+}
